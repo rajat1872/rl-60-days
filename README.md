@@ -24,3 +24,4 @@ Code uses long descriptive names and asserts on hand-checked values, so every sc
 | 09 | DPO: preference loss on the policy, Z cancels, implicit reward | `python day09_dpo/dpo_tabular.py` |
 | 10 | GRPO: group-relative advantages, k1 vs k3 KL, zero-signal groups | `python day10_grpo/grpo_from_scratch.py` |
 | 11 | RLVR: verifiable rewards for maths, code, JSON, and 25 adversarial cases | `python day11_rlvr_verifiable_rewards/adversarial_reward_tests.py` |
+| 12 | Goodhart: reward-model over-optimisation with best-of-n, proxy vs gold | `python day12_goodhart_overoptimisation/overoptimisation_best_of_n.py` |
