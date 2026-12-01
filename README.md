@@ -23,3 +23,4 @@ Code uses long descriptive names and asserts on hand-checked values, so every sc
 | 08 | RLHF pipeline: Bradley–Terry reward model, KL-regularised policy | `python day08_rlhf_reward_model_and_kl/reward_model_and_kl.py` |
 | 09 | DPO: preference loss on the policy, Z cancels, implicit reward | `python day09_dpo/dpo_tabular.py` |
 | 10 | GRPO: group-relative advantages, k1 vs k3 KL, zero-signal groups | `python day10_grpo/grpo_from_scratch.py` |
+| 11 | RLVR: verifiable rewards for maths, code, JSON, and 25 adversarial cases | `python day11_rlvr_verifiable_rewards/adversarial_reward_tests.py` |
