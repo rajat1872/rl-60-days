@@ -26,3 +26,4 @@ Code uses long descriptive names and asserts on hand-checked values, so every sc
 | 11 | RLVR: verifiable rewards for maths, code, JSON, and 25 adversarial cases | `python day11_rlvr_verifiable_rewards/adversarial_reward_tests.py` |
 | 12 | Goodhart: reward-model over-optimisation with best-of-n, proxy vs gold | `python day12_goodhart_overoptimisation/overoptimisation_best_of_n.py` |
 | 13 | GRPO on GSM8K with TRL and the Day 11 verifier; CPU smoke test (the full run needs a GPU) | `python day13_grpo_gsm8k_trl/grpo_smoke_test_cpu.py` |
+| 15 | The ReAct agent loop: thought, one tool call, observation; terminated vs truncated; traces | `python day15_react_agent_loop/react_agent_loop.py` |
